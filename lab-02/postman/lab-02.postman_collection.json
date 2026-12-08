@@ -1,0 +1,380 @@
+{
+  "info": {
+    "name": "bmtt-python lab-02",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:5000/api"
+    }
+  ],
+  "item": [
+    {
+      "name": "CAESAR",
+      "item": [
+        {
+          "name": "encrypt",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"plain_text\": \"HUTECH\",\n    \"key\": \"3\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/caesar/encrypt",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "caesar",
+                "encrypt"
+              ]
+            }
+          }
+        },
+        {
+          "name": "decrypt",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"cipher_text\": \"KXWHFK\",\n    \"key\": \"3\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/caesar/decrypt",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "caesar",
+                "decrypt"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "VIGENERE",
+      "item": [
+        {
+          "name": "encrypt",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"plain_text\": \"HUTECH\",\n    \"key\": \"ABC\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/vigenere/encrypt",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "vigenere",
+                "encrypt"
+              ]
+            }
+          }
+        },
+        {
+          "name": "decrypt",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"cipher_text\": \"HVVEDJ\",\n    \"key\": \"ABC\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/vigenere/decrypt",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "vigenere",
+                "decrypt"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "RAIL FENCE",
+      "item": [
+        {
+          "name": "encrypt",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"plain_text\": \"HUTECHUNIVERSITY\",\n    \"key\": \"3\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/railfence/encrypt",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "railfence",
+                "encrypt"
+              ]
+            }
+          }
+        },
+        {
+          "name": "decrypt",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"cipher_text\": \"HCISUEHNVRIYTUET\",\n    \"key\": \"3\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/railfence/decrypt",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "railfence",
+                "decrypt"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "PLAY FAIR",
+      "item": [
+        {
+          "name": "creatematrix",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"key\": \"MONARCHY\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/playfair/creatematrix",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "playfair",
+                "creatematrix"
+              ]
+            }
+          }
+        },
+        {
+          "name": "encrypt",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"plain_text\": \"HOMNAYHANHDONG\",\n    \"key\": \"MONARCHY\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/playfair/encrypt",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "playfair",
+                "encrypt"
+              ]
+            }
+          }
+        },
+        {
+          "name": "decrypt",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"cipher_text\": \"FHOANBBOOYHRYQ\",\n    \"key\": \"MONARCHY\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/playfair/decrypt",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "playfair",
+                "decrypt"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "TRANSPOSITION",
+      "item": [
+        {
+          "name": "encrypt",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"plain_text\": \"HUTECH\",\n    \"key\": \"3\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/transposition/encrypt",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "transposition",
+                "encrypt"
+              ]
+            }
+          }
+        },
+        {
+          "name": "decrypt",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"cipher_text\": \"HEUCTH\",\n    \"key\": \"3\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/transposition/decrypt",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "transposition",
+                "decrypt"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
