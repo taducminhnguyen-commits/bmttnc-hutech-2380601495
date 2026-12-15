@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# Khoa bi mat khong duoc dua len GitHub
+cipher/rsa/keys/*.pem
+cipher/ecc/keys/*.pem
